@@ -10,6 +10,7 @@ There are currently three Utilities included in this Repo:
 
 The zdtPyApi module contains several functions used by either/both of the above Utilites. It is not executed explicetely. 
 
-These utilities should run in Python 2.7 and up. The -w argument in zdtmsg is only supported/functioning in Python 3.3 and up.
+These utilities should run in Python 2.7 and up. The -w argument in zdtmsg is only supported/functioning in Python 3.3 and up. You may need to create a symbolic link /usr/bin/python which points to the current version of python you are using, for example:
+**ln -s /usr/bin/python3 /usr/bin/python**
 
 [Installation](https://github.com/gkeuken/zPDT_Pub/wiki/Installation) - How to  
