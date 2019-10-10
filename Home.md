@@ -1,5 +1,7 @@
 Welcome to the zPDT_Stuff wiki!
 
+These utilities are run from the Linux host where zPDT emulation code is running.
+
 There are currently three Utilities included in this Repo:
 
 1) [zdtVcreate](https://github.com/gkeuken/zPDT_Pub/wiki/zdtVcreate) -  Create a zPDT emulated Disk File for attaching to z/OS emulated systems, and automatically initialize & mount to z/OS. Supports both SMS and Non-SMS volume creation and standard sizes up to Mod 54.
