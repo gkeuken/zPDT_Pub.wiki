@@ -20,6 +20,5 @@ zdtVcreate performs the following:
 - Optionally Varies drive online to z/OS
 - Optionally update Devmap file
 
-Since the "stub" file used (mentioned above in 2nd point) is based off a 3390 Mod 1, and the utility allows you to define up to a Mod 54, there is some offsets in the Disk file that are adjusted based on the sizing of the volume the user desires. The other issue is that in order for z/OS to realize the new volume size we need to run ICKDSF REFVTOC on the device (when it's online to z/OS).
 
 The interface to z/OS is via zPDT command oprmsg.
