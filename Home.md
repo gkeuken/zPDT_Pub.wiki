@@ -10,7 +10,7 @@ There are currently three Utilities included in this Repo:
 
 3) [zdtmsg](https://github.com/gkeuken/zPDT_Pub/wiki/zdtmsg) - send messages to z/OS console and get responses to your command. Great when you've logged off the User that started the emulator and oprmsg no longer gives you respones. 
 
-The STUB files are binary. 
+The mod?stub files are binary. 
 
 The zdtPyApi module contains several functions used by either/both of the above Utilites. It is not executed explicetely. 
 
