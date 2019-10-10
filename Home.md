@@ -8,6 +8,8 @@ There are currently three Utilities included in this Repo:
 
 3) [zdtmsg](https://github.com/gkeuken/zPDT_Pub/wiki/zdtmsg) - send messages to z/OS console and get responses to your command. Great when you've logged off the User that started the emulator and oprmsg no longer gives you respones. 
 
+The STUB files are binary. 
+
 The zdtPyApi module contains several functions used by either/both of the above Utilites. It is not executed explicetely. 
 
 These utilities should run in Python 2.7 and up. The -w argument in zdtmsg is only supported/functioning in Python 3.3 and up. You may need to create a symbolic link /usr/bin/python which points to the current version of python you are using, for example:
