@@ -1,6 +1,7 @@
 Welcome to the zPDT_Stuff wiki!
 
 These utilities are run from the Linux host where zPDT emulation code is running.
+These utilities are not fully compatible with emulated environments where z/OS is running as a guest in z/VM. In such environments you should use the -m option (for manual processing and take appropriate actions)
 
 There are currently three Utilities included in this Repo:
 
