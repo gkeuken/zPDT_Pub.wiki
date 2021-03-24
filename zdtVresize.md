@@ -28,5 +28,15 @@ awsrdr is a device (00c) configured via zPDT Devmap file. JES2 must also have a 
 If you are using an older version of ADCD, or another z/OS system, then you could use the -ssh option instead.
 To use the -ssh option you should configure an SSH key between linux and z/OS. It will work without an SSH key, however, you will be prompted several times for password. 
 
+Additional Notes:
+- On ADCD you will require Alter access to RACF Class DASDVOL .. you can use the below command examples:
+  permit * class(dasdvol) id(adcdmst) access(alter)
+  setropts raclist(dasdvol) refresh
+
+- If you are running ICKDSF REFVTOC manually or automated processing fails, ensure the volume is mounted as PRIVATE .. if needed the following command can be used:
+  MOUNT xxx,VOL=(SL,volser),USE=PRIVATE
+
+
+
 
 
