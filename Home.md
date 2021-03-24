@@ -15,7 +15,7 @@ There are currently three Utilities included in this Repo:
 
 The mod?stub files are binary. 
 
-The zdtPyApi module contains several functions used by either/both of the above Utilites. It is not executed explicitly. 
+The zdtPyApi module contains several functions used by the above Utilites. It is not executed explicitly. 
 
 These utilities require Python 3.3 or greater.
 
