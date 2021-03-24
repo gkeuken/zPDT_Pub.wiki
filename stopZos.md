@@ -1,0 +1,1 @@
+stopZos can be used to perform a clean shutdown of z/OS.
