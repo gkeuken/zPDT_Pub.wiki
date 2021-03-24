@@ -4,15 +4,19 @@ stopZos can be executed on any recent ADCD released by ZD&T and deployed by ZD&T
 
 stopZos parameters:
 
--c shutdown_command       Where shutdown_command is the z/OS console command required to shutdown z/OS. For ZD&T ADCD that has been IPL'd 
-                          with the AU, NV or NZ options you do not need to specify this option. The default is %netv shutsys. For any other 
-                          z/OS system this command should be specified enclosed in single quotes. For example: stopZos -c 's shutcs'
+-c shutdown_command       
+Where shutdown_command is the z/OS console command required to shutdown z/OS. For ZD&T ADCD that has been IPL'd 
+with the AU, NV or NZ options you do not need to specify this option. The default is %netv shutsys. For any other 
+z/OS system this command should be specified enclosed in single quotes. For example: stopZos -c 's shutcs'
 
--z end_task               Where end_task is the final z/OS subsystem that signifies z/OS is completely down. The default is JES2.
+-z end_task
+Where end_task is the final z/OS subsystem that signifies z/OS is completely down. The default is JES2.
 
--t seconds                Where seconds is the number of seconds to wait for z/OS to complete shutdown. The default is 300 seconds.
+-t seconds
+Where seconds is the number of seconds to wait for z/OS to complete shutdown. The default is 300 seconds.
 
--awsstop                  If specified then after z/OS is down the zPDT command "awsstop" will be executed to terminate zPDT. Default action 
-                          is the zPDT emulator will remain active and "awsstop" will need to be executed manually or via other means.
+-awsstop 
+If specified then after z/OS is down the zPDT command "awsstop" will be executed to terminate zPDT. Default action 
+is the zPDT emulator will remain active and "awsstop" will need to be executed manually or via other means.
 
  
