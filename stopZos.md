@@ -19,4 +19,12 @@ Where seconds is the number of seconds to wait for z/OS to complete shutdown. Th
 If specified then after z/OS is down the zPDT command "awsstop" will be executed to terminate zPDT. Default action 
 is the zPDT emulator will remain active and "awsstop" will need to be executed manually or via other means.
 
+Examples:
+
+stopZos -c 's shutcs' -z JES2 -t 200
+Above example uses z/OS command => s shutcs to initiate shutdown of z/OS, the final task to signify that z/OS is down will be JES2 (JES2 must end to signify z/OS is down), timeout of 200 seconds after which the script will end. zPDT command awsstop will NOT be issued.
+
+stopZos -c 's shutsys' -z TASKB -t 400 -awsstop
+Above example uses z/OS command => s shutsys to initiate shutdown of z/OS, the final task to signify that z/OS is down will be TASKB (TASKB must end to signify z/OS is down), timeout of 400 seconds after which the script will end. zPDT command awsstop will be issued after z/OS is down or after the specified timeout .
+
  
