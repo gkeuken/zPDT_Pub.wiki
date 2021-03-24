@@ -19,6 +19,9 @@ Where seconds is the number of seconds to wait for z/OS to complete shutdown. Th
 If specified then after z/OS is down the zPDT command "awsstop" will be executed to terminate zPDT. Default action 
 is the zPDT emulator will remain active and "awsstop" will need to be executed manually or via other means.
 
+-noverify 
+If specified, bypass any prompts to continue/abort
+
 Examples:
 
 stopZos -c 's shutcs' -z JES2 -t 200
