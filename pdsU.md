@@ -1,12 +1,20 @@
 pdsU is nothing more than a "wrapper" for pdsUtil. The nice thing is you can extract, edit and overlay with just one command. Using pdsUtil requires you first extract a pds member from z/OS disk volume, edit the resulting text file, then run pdsUtil again to overlay the file back to the z/OS disk.  With pdsU all this can happen with one command:
 
-  pdsU accepts six parameters 
+pdsU accepts six parameters 
   -d Volume Directory           Optional: will default to current directory
+
   -v Volume Name                Required: Volume containing the PDS to be updated
+
   -p PDS Name                   Required. PDS Name containing the Member to be updated
+
   -q Member Name                Required. Member Name to be updated
+
   -r Search String              Required. Search String to be replaced by Replacement String
+
   -x Replacement String         Required. Replacement string which will replace Search String
+
+
+
 
 To update a pds Member to change string ABC with XYZ then you could run the following command:
 
