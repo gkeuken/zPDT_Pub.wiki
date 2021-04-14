@@ -28,3 +28,5 @@ Notes:
 - If you are replacing complex strings that contain special characters it is best to enclose the string in quotes, for example:
 pdsU -d /home/ibmsys1/zdt/volumes -v C4CFG1 -p ADCD.Z24C.PARMLIB -m MEMBER1 -r "172.26.1.2" -x "10.1.1.2"
 
+- If you leave off the Replacement String (-x) then you can "test" what lines will match your search string as no replacements will be made if there is no -x specification. 
+
