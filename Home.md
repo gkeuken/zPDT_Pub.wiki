@@ -11,7 +11,9 @@ There are currently three Utilities included in this Repo:
 
 3) [zdtmsg](https://github.com/gkeuken/zPDT_Pub/wiki/zdtmsg) - send messages to z/OS console and get responses to your command. Great when you've logged off the User that started the emulator and oprmsg no longer gives you respones. 
 
-4) [stopZos](https://github.com/gkeuken/zPDT_Pub/wiki/stopZos) - Shutdown z/OS operating system. For ADCD there are no required parameters. 
+4) [stopZos](https://github.com/gkeuken/zPDT_Pub/wiki/stopZos) - Shutdown z/OS operating system. For ADCD there are no required parameters.
+
+5) [pdsU](https://github.com/gkeuken/zPDT_Pub/wiki/pdsU) - pdsUtil wrapper. 
 
 The mod?stub files are binary. 
 
