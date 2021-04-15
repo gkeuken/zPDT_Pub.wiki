@@ -30,3 +30,5 @@ pdsU -d /home/ibmsys1/zdt/volumes -v C4CFG1 -p ADCD.Z24C.PARMLIB -m MEMBER1 -r "
 
 - If you leave off the Replacement String (-x) then you can "test" what lines will match your search string as no replacements will be made if there is no -x specification. 
 
+- This utility creates a backup of the member being changed in /tmp/memName_original
+
