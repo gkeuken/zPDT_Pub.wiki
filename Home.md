@@ -13,7 +13,7 @@ There are currently three Utilities included in this Repo:
 
 4) [stopZos](https://github.com/gkeuken/zPDT_Pub/wiki/stopZos) - Shutdown z/OS operating system. For ADCD there are no required parameters.
 
-5) [pdsU](https://github.com/gkeuken/zPDT_Pub/wiki/pdsU) - pdsUtil wrapper. 
+5) [zdtpdsu](https://github.com/gkeuken/zPDT_Pub/wiki/zdtpdsu) - pdsUtil wrapper. 
 
 The mod?stub files are binary. 
 
