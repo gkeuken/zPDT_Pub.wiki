@@ -22,6 +22,9 @@ is the zPDT emulator will remain active and "awsstop" will need to be executed m
 -noverify 
 If specified, bypass any prompts to continue/abort
 
+-reipl
+If specified, will re-IPL the z/OS system after shutdown has completed. The IPL will done using the same IPL parameters the system last used. This option cannot be used with -awsstop 
+
 Examples:
 
 stopZos -c 's shutcs' -z JES2 -t 200
@@ -29,5 +32,8 @@ Above example uses z/OS command => s shutcs to initiate shutdown of z/OS, the fi
 
 stopZos -c 's shutsys' -z TASKB -t 400 -awsstop
 Above example uses z/OS command => s shutsys to initiate shutdown of z/OS, the final task to signify that z/OS is down will be TASKB (TASKB must end to signify z/OS is down), timeout of 400 seconds after which the script will end. zPDT command awsstop will be issued after z/OS is down or after the specified timeout .
+
+stopZos -noverify -reipl
+Above example will shutdown z/OS (an ADCD image since no specific shutdown command was specified) and after shutdown the system will be re-IPL'd using the same IPL parameter last used.
 
  
